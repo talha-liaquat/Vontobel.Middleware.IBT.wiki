@@ -10,6 +10,6 @@ The solution to ensure the message delivery from a Source end-point to destinati
 ![](https://github.com/talha-liaquat/Vontobel.Middleware.IBT/blob/master/ArchitectureDiagram.png)
 
 Future:
-Add logging framework e.g. log4net
-Implementation of different end points e.g. MSMQ, IBM MQ, Restful Services etc
-To configure multiple sources & sinks via configuration file or database.
+* Add logging framework e.g. log4net
+* Implementation of different end points e.g. MSMQ, IBM MQ, Restful Services etc
+* To configure multiple sources & sinks via configuration file or database.
