@@ -2,7 +2,7 @@ Welcome to the Vontobel.Middleware.IBT wiki!
 
 The solution to ensure the message delivery from a Source end-point to destination end-point. 
 
-Ke
+**Key Features**
 * **Extendable Source & Sink:** Future implementations can be added without altering the framework.
 * **Ensure Message Delivery** All the messages and subscriptions are storied in Database. Once the message is delivered to particular Partner, the system ensure it wont be sent again. However if required can be pushed again.
 
